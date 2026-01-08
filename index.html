@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026SS Collection: FADE TO NEW - Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Inter:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Slate 900 */
+            color: #f8fafc; /* Slate 50 */
+        }
+
+        h1, h2, h3, .serif-font {
+            font-family: 'Noto Serif JP', serif;
+        }
+
+        /* Chart Container Styling - MANDATORY */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1e293b; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3b82f6; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2563eb; 
+        }
+
+        /* Animation utilities */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- 
+        Selected Palette: Electric Night
+        Background: #0f172a (Slate 900)
+        Cards: #1e293b (Slate 800)
+        Primary Text: #f8fafc (Slate 50)
+        Accent 1 (Vibrant Blue): #3b82f6 (Blue 500)
+        Accent 2 (Cyan): #06b6d4 (Cyan 500)
+        
+        Plan Summary:
+        1. Hero: Title "FADE TO NEW"
+        2. Intro: Concept "Quiet Confidence"
+        3. Matrix: 4 Models/Lifestyles (Grid)
+        4. Styling: 3 Pillars (Cards)
+        5. Data: Video Strategy (Charts - Donut & Bar)
+        6. Flow: Timeline (CSS)
+        7. Detail: Sanpaku Motif
+    -->
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+        <!-- HEADER / HERO -->
+        <section class="text-center space-y-6 fade-in-up">
+            <div class="inline-block px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm font-semibold tracking-wider uppercase border border-blue-500/20 mb-4">
+                2026 Spring / Summer Collection
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-white serif-font">
+                FADE TO NEW
+            </h1>
+            <p class="text-2xl md:text-3xl text-blue-400 font-light serif-font">
+                Quiet Confidence
+            </p>
+            <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto rounded-full mt-6"></div>
+        </section>
+
+        <!-- CONCEPT -->
+        <section class="max-w-3xl mx-auto text-center bg-slate-800/50 rounded-2xl p-8 border border-slate-700 shadow-xl fade-in-up delay-100">
+            <h2 class="text-xl text-cyan-400 font-semibold mb-4 uppercase tracking-widest">Concept</h2>
+            <p class="text-lg md:text-xl leading-relaxed italic text-slate-300">
+                「変わらないために、変わり続ける。」
+            </p>
+            <p class="mt-4 text-slate-400 leading-relaxed">
+                整えるのは評価されるためではない。自分が、自分をどう見るか。それが、全ての原点。<br>
+                大人の男に必要なのは派手さではなく、<strong>「静かな自信」</strong>。
+            </p>
+        </section>
+
+        <!-- TARGET & LIFESTYLE MATRIX -->
+        <section class="fade-in-up delay-200">
+            <div class="border-l-4 border-blue-500 pl-4 mb-8">
+                <h2 class="text-3xl font-bold text-white serif-font">Model & Styling Strategy</h2>
+                <p class="text-slate-400 mt-2">4人の紳士、3つの顔。異なるライフスタイルを通して表現する普遍性。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Model A -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg border-t-4 border-blue-600 hover:bg-slate-750 transition duration-300">
+                    <div class="text-blue-400 text-4xl mb-4 font-serif">A</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Biz Traveler</h3>
+                    <p class="text-sm text-slate-400 mb-4">都市と地方を行き来する出張ビジネスパーソン。</p>
+                    <div class="text-xs font-mono bg-slate-900/50 p-2 rounded text-blue-300">Business Use</div>
+                </div>
+                <!-- Model B -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg border-t-4 border-cyan-500 hover:bg-slate-750 transition duration-300">
+                    <div class="text-cyan-400 text-4xl mb-4 font-serif">B</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Workcation</h3>
+                    <p class="text-sm text-slate-400 mb-4">仕事と現地時間を両取りするワーケーション型。</p>
+                    <div class="text-xs font-mono bg-slate-900/50 p-2 rounded text-cyan-300">On/Off Hybrid</div>
+                </div>
+                <!-- Model C -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg border-t-4 border-blue-400 hover:bg-slate-750 transition duration-300">
+                    <div class="text-blue-300 text-4xl mb-4 font-serif">C</div>
+                    <h3 class="text-xl font-bold text-white mb-2">City Casual</h3>
+                    <p class="text-sm text-slate-400 mb-4">都心で働く「きれいめカジュアル派」会社員。</p>
+                    <div class="text-xs font-mono bg-slate-900/50 p-2 rounded text-blue-200">Clean Casual</div>
+                </div>
+                <!-- Model D -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg border-t-4 border-cyan-300 hover:bg-slate-750 transition duration-300">
+                    <div class="text-cyan-200 text-4xl mb-4 font-serif">D</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Resort & Trip</h3>
+                    <p class="text-sm text-slate-400 mb-4">週末に小旅行を楽しむ大人の男性。</p>
+                    <div class="text-xs font-mono bg-slate-900/50 p-2 rounded text-cyan-100">Relaxed Luxury</div>
+                </div>
+            </div>
+
+            <!-- 3 Core Styling Pillars -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-xl border border-slate-700 text-center">
+                    <div class="text-3xl mb-3">👔</div>
+                    <h4 class="text-lg font-bold text-white">Official Look</h4>
+                    <p class="text-sm text-slate-400">ジャケパン。人前に出る際の軸。</p>
+                </div>
+                <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-xl border border-slate-700 text-center">
+                    <div class="text-3xl mb-3">🧳</div>
+                    <h4 class="text-lg font-bold text-white">Travel Setup</h4>
+                    <p class="text-sm text-slate-400">動けるスーツ。出張・ワーケーションに。</p>
+                </div>
+                <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-6 rounded-xl border border-slate-700 text-center">
+                    <div class="text-3xl mb-3">🩳</div>
+                    <h4 class="text-lg font-bold text-white">Summer Corduroy</h4>
+                    <p class="text-sm text-slate-400">ショーツ。シティ、リゾート、リラックス。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO PRODUCTION STRATEGY (CHARTS) -->
+        <section class="fade-in-up delay-300">
+            <div class="border-l-4 border-cyan-500 pl-4 mb-8">
+                <h2 class="text-3xl font-bold text-white serif-font">Video Production Strategy</h2>
+                <p class="text-slate-400 mt-2">世界観（所作・空気感）を優先し（7割）、商品やヘアは「結果として映る」バランスで構成。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                
+                <!-- Chart 1: Ratio -->
+                <div class="bg-slate-800 rounded-2xl p-6 shadow-xl border border-slate-700">
+                    <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
+                        <span class="w-2 h-8 bg-blue-500 rounded mr-3"></span>
+                        Content Ratio (7:3)
+                    </h3>
+                    <p class="text-sm text-slate-400 mb-6">
+                        「世界観」を優先し、紳士の日常と自信を表現。商品はその物語の一部として描く。
+                    </p>
+                    <div class="chart-container">
+                        <canvas id="ratioChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart 2: Deliverables -->
+                <div class="bg-slate-800 rounded-2xl p-6 shadow-xl border border-slate-700">
+                    <h3 class="text-lg font-semibold text-white mb-4 flex items-center">
+                        <span class="w-2 h-8 bg-cyan-500 rounded mr-3"></span>
+                        Deliverables Breakdown (10 Total)
+                    </h3>
+                    <p class="text-sm text-slate-400 mb-6">
+                        ブランドイメージ確立のための横型シネマティック動画と、SNS/Reels用の縦型動画のミックス構成。
+                    </p>
+                    <div class="chart-container">
+                        <canvas id="deliverablesChart"></canvas>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- STORY FLOW TIMELINE (UPDATED: Centered & Larger Text) -->
+        <section class="max-w-6xl mx-auto fade-in-up">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white serif-font">Story Flow</h2>
+                <p class="text-blue-400 font-serif italic text-xl mt-3">A Day of "Quiet Confidence"</p>
+            </div>
+
+            <div class="relative">
+                <!-- Center Line (Desktop) -->
+                <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-slate-800 -translate-x-1/2 rounded-full"></div>
+                <!-- Left Line (Mobile) -->
+                <div class="md:hidden absolute left-6 top-0 bottom-0 w-1 bg-slate-800 rounded-full"></div>
+
+                <div class="space-y-16"> <!-- Spacing between items -->
+                    
+                    <!-- 01. Morning -->
+                    <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <!-- Marker -->
+                        <div class="absolute left-[20px] top-0 md:left-1/2 md:top-8 w-6 h-6 rounded-full bg-blue-500 shadow-[0_0_20px_rgba(59,130,246,0.6)] border-4 border-slate-900 md:-translate-x-1/2 z-10"></div>
+                        
+                        <!-- Time (Left on Desktop) -->
+                        <div class="pl-16 md:pl-0 md:pr-16 md:text-right">
+                            <span class="block text-4xl md:text-5xl font-bold text-blue-500 serif-font mb-2">01. Morning</span>
+                            <span class="text-lg md:text-xl text-slate-400 tracking-widest uppercase">静かな立ち上がり</span>
+                        </div>
+                        
+                        <!-- Content (Right on Desktop) -->
+                        <div class="pl-16 md:pl-16">
+                            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-xl relative group hover:border-blue-500/50 transition-colors">
+                                <!-- Arrow for desktop -->
+                                <div class="hidden md:block absolute top-8 left-[-10px] w-5 h-5 bg-slate-800 border-l border-b border-slate-700 rotate-45 group-hover:border-blue-500/50 transition-colors"></div>
+                                
+                                <h4 class="text-2xl md:text-3xl text-white font-bold mb-4">身支度・ルーティン</h4>
+                                <p class="text-lg text-slate-300 mb-5 leading-relaxed">自宅のシーン。洗顔、ヘアセット、着替え。</p>
+                                <div class="text-base bg-slate-900/60 p-4 rounded-lg border-l-4 border-cyan-400 text-cyan-100">
+                                    <strong>Key Action:</strong> ジャケットを羽織り、ラペルに<span class="text-white font-bold">アミュレットピン（三白眼）</span>を忍ばせる。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 02. Daytime -->
+                    <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div class="absolute left-[20px] top-0 md:left-1/2 md:top-8 w-6 h-6 rounded-full bg-cyan-500 shadow-[0_0_20px_rgba(6,182,212,0.6)] border-4 border-slate-900 md:-translate-x-1/2 z-10"></div>
+                        
+                        <div class="pl-16 md:pl-0 md:pr-16 md:text-right">
+                            <span class="block text-4xl md:text-5xl font-bold text-cyan-500 serif-font mb-2">02. Daytime</span>
+                            <span class="text-lg md:text-xl text-slate-400 tracking-widest uppercase">仕事と余暇のあいだ</span>
+                        </div>
+                        
+                        <div class="pl-16 md:pl-16">
+                            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-xl relative group hover:border-cyan-500/50 transition-colors">
+                                <div class="hidden md:block absolute top-8 left-[-10px] w-5 h-5 bg-slate-800 border-l border-b border-slate-700 rotate-45 group-hover:border-cyan-500/50 transition-colors"></div>
+
+                                <h4 class="text-2xl md:text-3xl text-white font-bold mb-4">仕事と街</h4>
+                                <p class="text-lg text-slate-300 mb-5 leading-relaxed">シティウォーク、カフェ、ワークスペース。<br>Official Look & Travel Setup。</p>
+                                <div class="text-base bg-slate-900/60 p-4 rounded-lg border-l-4 border-blue-400 text-blue-100">
+                                    <strong>Key Action:</strong> PCを閉じる、アイウェアを外す、リネンチーフを使う。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 03. Evening -->
+                    <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div class="absolute left-[20px] top-0 md:left-1/2 md:top-8 w-6 h-6 rounded-full bg-purple-500 shadow-[0_0_20px_rgba(168,85,247,0.6)] border-4 border-slate-900 md:-translate-x-1/2 z-10"></div>
+                        
+                        <div class="pl-16 md:pl-0 md:pr-16 md:text-right">
+                            <span class="block text-4xl md:text-5xl font-bold text-purple-500 serif-font mb-2">03. Evening</span>
+                            <span class="text-lg md:text-xl text-slate-400 tracking-widest uppercase">余白の時間</span>
+                        </div>
+                        
+                        <div class="pl-16 md:pl-16">
+                            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-xl relative group hover:border-purple-500/50 transition-colors">
+                                <div class="hidden md:block absolute top-8 left-[-10px] w-5 h-5 bg-slate-800 border-l border-b border-slate-700 rotate-45 group-hover:border-purple-500/50 transition-colors"></div>
+
+                                <h4 class="text-2xl md:text-3xl text-white font-bold mb-4">くつろぎ</h4>
+                                <p class="text-lg text-slate-300 mb-5 leading-relaxed">バー、テラス、夕暮れ。<br>Summer Corduroy Shorts スタイル。</p>
+                                <div class="text-base bg-slate-900/60 p-4 rounded-lg border-l-4 border-purple-400 text-purple-100">
+                                    <strong>Key Action:</strong> アスコットタイに付け替え、ジャケットを肩掛け。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SPECIAL DETAIL: SANPAKU -->
+        <section class="bg-slate-800 rounded-2xl p-8 border border-slate-700 relative overflow-hidden fade-in-up">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-1 text-center md:text-left">
+                    <div class="text-5xl mb-2">👁️</div>
+                    <h3 class="text-2xl font-bold text-white serif-font">Hidden Motif</h3>
+                    <p class="text-blue-400 text-lg">"SANPAKU"</p>
+                </div>
+                <div class="md:col-span-2">
+                    <p class="text-slate-300 mb-4">
+                        「自分を見張るお守り」として、映像・画像の随所に「三白眼」モチーフを忍ばせる。
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="bg-slate-900 p-3 rounded text-center border border-slate-700">
+                            <span class="block text-cyan-400 text-xs uppercase mb-1">Check Point 1</span>
+                            <span class="text-sm text-white">ジャケットを羽織る手元</span>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded text-center border border-slate-700">
+                            <span class="block text-cyan-400 text-xs uppercase mb-1">Check Point 2</span>
+                            <span class="text-sm text-white">裏首の刺繍</span>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded text-center border border-slate-700">
+                            <span class="block text-cyan-400 text-xs uppercase mb-1">Check Point 3</span>
+                            <span class="text-sm text-white">職人の検品シーン</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center text-slate-500 text-sm border-t border-slate-800 pt-8 pb-12">
+            <p class="mb-2">2026SS Collection "FADE TO NEW"</p>
+            <p>静かな自信を持つ紳士たちのために。</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // Chart Configuration and Initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // Common Options for Style
+            Chart.defaults.color = '#94a3b8'; // Slate 400
+            Chart.defaults.font.family = "'Inter', sans-serif";
+
+            // --- Tooltip Callback for Multiline Labels (MANDATORY) ---
+            const tooltipTitleCallback = function(tooltipItems) {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+
+            // --- Label Wrapping Logic (MANDATORY) ---
+            function wrapLabel(label) {
+                if (label.length > 16) {
+                    const words = label.split(' ');
+                    const lines = [];
+                    let currentLine = words[0];
+
+                    for (let i = 1; i < words.length; i++) {
+                        if (currentLine.length + 1 + words[i].length <= 16) {
+                            currentLine += ' ' + words[i];
+                        } else {
+                            lines.push(currentLine);
+                            currentLine = words[i];
+                        }
+                    }
+                    lines.push(currentLine);
+                    return lines;
+                }
+                return label;
+            }
+
+            // --- Chart 1: Ratio Donut Chart ---
+            const ctxRatio = document.getElementById('ratioChart').getContext('2d');
+            
+            // Data Labels to Process
+            const rawRatioLabels = ['世界観（所作・空気感）', '商品・ヘア'];
+            const processedRatioLabels = rawRatioLabels.map(wrapLabel);
+
+            new Chart(ctxRatio, {
+                type: 'doughnut',
+                data: {
+                    labels: processedRatioLabels,
+                    datasets: [{
+                        data: [70, 30],
+                        backgroundColor: [
+                            '#3b82f6', // Blue 500 (Vibrant)
+                            '#1e293b'  // Slate 800 (Darker/Background blend)
+                        ],
+                        borderColor: '#0f172a',
+                        borderWidth: 2,
+                        hoverOffset: 10
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                padding: 20,
+                                usePointStyle: true,
+                                pointStyle: 'circle'
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(15, 23, 42, 0.9)',
+                            titleColor: '#fff',
+                            bodyColor: '#cbd5e1',
+                            padding: 12,
+                            borderColor: '#334155',
+                            borderWidth: 1,
+                            callbacks: {
+                                title: tooltipTitleCallback,
+                                label: function(context) {
+                                    return context.parsed + '% Composition';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // --- Chart 2: Deliverables Bar Chart ---
+            const ctxDeliverables = document.getElementById('deliverablesChart').getContext('2d');
+
+            // Data Labels to Process
+            const rawDelivLabels = ['世界観（本編・予告）', 'ルック＆ヘア', 'クラフト（ブランド/BTS）', 'アイテム特集'];
+            const processedDelivLabels = rawDelivLabels.map(wrapLabel);
+
+            new Chart(ctxDeliverables, {
+                type: 'bar',
+                data: {
+                    labels: processedDelivLabels,
+                    datasets: [{
+                        label: '動画本数',
+                        data: [2, 4, 2, 2],
+                        backgroundColor: [
+                            '#3b82f6', // Blue
+                            '#06b6d4', // Cyan
+                            '#a855f7', // Purple
+                            '#64748b'  // Slate
+                        ],
+                        borderRadius: 6,
+                        barPercentage: 0.6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: {
+                                color: '#334155', // Slate 700
+                                borderDash: [5, 5]
+                            },
+                            ticks: {
+                                stepSize: 1
+                            }
+                        },
+                        x: {
+                            grid: {
+                                display: false
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(15, 23, 42, 0.9)',
+                            titleColor: '#fff',
+                            bodyColor: '#cbd5e1',
+                            padding: 12,
+                            borderColor: '#334155',
+                            borderWidth: 1,
+                            callbacks: {
+                                title: tooltipTitleCallback
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+    
+    <!-- 
+        NO MERMAID JS USED. 
+        NO SVG GRAPHICS USED.
+    -->
+</body>
+</html>
